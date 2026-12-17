@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { ScrollLink } from "@/components/scroll-link";
+import { assetPath } from "@/lib/base-path";
 
 export function CaseFrame({
   children,
@@ -33,7 +34,7 @@ export function CaseNav({
           className="inline-flex items-center gap-2 font-epilogue text-[15px] font-semibold text-ink"
         >
           <img
-            src="/homepage/imgArrowRight.svg"
+            src={assetPath("/homepage/imgArrowRight.svg")}
             alt=""
             width={16}
             height={16}
@@ -93,7 +94,7 @@ export function Shot({
 }) {
   return (
     <img
-      src={src}
+      src={assetPath(src)}
       alt={alt}
       width={width}
       height={height}

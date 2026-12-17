@@ -3,13 +3,14 @@ import type { ReactNode } from "react";
 import { projects, type Project } from "@/content/site";
 import { PageWrap } from "@/components/page-wrap";
 import { SectionLabel } from "@/components/section-label";
+import { assetPath } from "@/lib/base-path";
 
 function CardBody({ project }: { project: Project }) {
   return (
     <>
       <div className={`relative aspect-[553/206] w-full shrink-0 ${project.thumbnailClassName}`}>
         <img
-          src={project.image}
+          src={assetPath(project.image)}
           alt={project.imageAlt}
           width={2104}
           height={748}
@@ -31,7 +32,7 @@ function CardBody({ project }: { project: Project }) {
             {project.title}
           </h3>
           <img
-            src={project.chevron}
+            src={assetPath(project.chevron)}
             alt=""
             width={21}
             height={21}

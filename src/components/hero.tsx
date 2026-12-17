@@ -1,6 +1,7 @@
 import { site } from "@/content/site";
 import { PageWrap } from "@/components/page-wrap";
 import { ScrollLink } from "@/components/scroll-link";
+import { assetPath } from "@/lib/base-path";
 
 export function Hero() {
   return (
@@ -30,7 +31,7 @@ export function Hero() {
           >
             {site.exploreLabel}
             <img
-              src="/homepage/imgArrowRight.svg"
+              src={assetPath("/homepage/imgArrowRight.svg")}
               alt=""
               width={16}
               height={16}
@@ -41,7 +42,7 @@ export function Hero() {
         <div className="mx-auto flex w-full max-w-[420px] shrink-0 items-center justify-center xl:mx-0 xl:h-[480px] xl:w-[420px] xl:max-w-none xl:p-4">
           <div className="relative aspect-[396/458] w-full shrink-0 border border-black xl:aspect-auto xl:box-content xl:h-[458px] xl:w-[396px]">
             <img
-              src="/homepage/imgProfilePicture.jpg"
+              src={assetPath("/homepage/imgProfilePicture.jpg")}
               alt="Portrait of Sarabjit Kaur Bedi"
               width={3024}
               height={4032}

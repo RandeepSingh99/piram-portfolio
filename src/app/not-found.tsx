@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { PageWrap } from "@/components/page-wrap";
 import { site } from "@/content/site";
+import { assetPath } from "@/lib/base-path";
 
 export default function NotFound() {
   return (
@@ -17,7 +18,7 @@ export default function NotFound() {
           className="mt-10 inline-flex items-center gap-3 rounded-button bg-ink px-9 py-4 font-epilogue text-[13px] leading-[normal] font-bold tracking-[0.2px] text-white hover:bg-hover-ink"
         >
           <img
-            src="/homepage/imgArrowRight.svg"
+            src={assetPath("/homepage/imgArrowRight.svg")}
             alt=""
             width={16}
             height={16}

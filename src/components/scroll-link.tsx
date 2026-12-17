@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { stripBasePath } from "@/lib/base-path";
 import type { CSSProperties, MouseEvent, ReactNode } from "react";
 
 type ScrollLinkProps = {
@@ -78,14 +79,21 @@ export function ScrollLink({ href, className, style, children }: ScrollLinkProps
       return;
     }
 
+    // Compare routes without the base path or trailing slash, so the check holds
+    // when the site is served under /piram-portfolio.
     const url = new URL(href, window.location.origin);
-    if (url.pathname !== pathname || url.hash.length < 2) return;
+    if (stripBasePath(url.pathname) !== stripBasePath(pathname) || url.hash.length < 2) return;
 
     const target = document.getElementById(url.hash.slice(1));
     if (!target) return;
 
     event.preventDefault();
-    window.history.pushState(null, "", `${url.pathname}${url.hash}`);
+    // Keep the current pathname so the base path is not dropped from the URL.
+    window.history.pushState(
+      null,
+      "",
+      `${window.location.pathname}${window.location.search}${url.hash}`,
+    );
     scrollToTarget(target);
   };
 

@@ -1,5 +1,6 @@
 import { site } from "@/content/site";
 import { PageWrap } from "@/components/page-wrap";
+import { assetPath } from "@/lib/base-path";
 
 function ContactGlow() {
   return (
@@ -9,7 +10,11 @@ function ContactGlow() {
         className="pointer-events-none absolute -top-16 -right-16 size-[180px] xl:-top-[100px] xl:-right-[120px] xl:size-[280px]"
       >
         <div className="absolute inset-[-28.57%]">
-          <img src="/homepage/imgEllipse.svg" alt="" className="block size-full max-w-none" />
+          <img
+            src={assetPath("/homepage/imgEllipse.svg")}
+            alt=""
+            className="block size-full max-w-none"
+          />
         </div>
       </div>
       <div
@@ -17,7 +22,11 @@ function ContactGlow() {
         className="pointer-events-none absolute -bottom-12 -left-12 size-[150px] xl:-bottom-[80px] xl:-left-[80px] xl:size-[220px]"
       >
         <div className="absolute inset-[-36.36%]">
-          <img src="/homepage/imgEllipse1.svg" alt="" className="block size-full max-w-none" />
+          <img
+            src={assetPath("/homepage/imgEllipse1.svg")}
+            alt=""
+            className="block size-full max-w-none"
+          />
         </div>
       </div>
     </>
@@ -57,7 +66,7 @@ export function ContactSection() {
             <div className="flex items-center gap-4">
               <div className="flex size-12 shrink-0 items-center justify-center rounded-full bg-dot-pink">
                 <img
-                  src="/homepage/imgMail.svg"
+                  src={assetPath("/homepage/imgMail.svg")}
                   alt=""
                   width={20}
                   height={20}
@@ -79,7 +88,7 @@ export function ContactSection() {
             <div className="flex items-center gap-4">
               <div className="flex size-12 shrink-0 items-center justify-center rounded-full bg-dot-green">
                 <img
-                  src="/homepage/imgPhone.svg"
+                  src={assetPath("/homepage/imgPhone.svg")}
                   alt=""
                   width={20}
                   height={20}
@@ -101,7 +110,7 @@ export function ContactSection() {
             <div className="flex items-center gap-4">
               <div className="flex size-12 shrink-0 items-center justify-center rounded-full bg-pin">
                 <img
-                  src="/homepage/imgMapPin.svg"
+                  src={assetPath("/homepage/imgMapPin.svg")}
                   alt=""
                   width={20}
                   height={20}
