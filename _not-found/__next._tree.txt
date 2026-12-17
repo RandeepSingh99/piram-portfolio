@@ -1,0 +1,5 @@
+:HL["/piram-portfolio/_next/static/chunks/2wrv6n2p6p84m.css","style"]
+:HL["/piram-portfolio/homepage/imgArrowRight.svg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"xXvkX4UFfJhyBQATipA5w","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
