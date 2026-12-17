@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+/*
+  Design tokens from Figma frame 162280:6827 (introduction-homepage).
+  Spacing in use: 4, 12, 16, 24, 32, 36, 40, 44, 48, 64, 96, 120.
+  At 1280px the frame's 64px side padding is a centered 1152px column.
+*/
+
+@theme {
+  --color-ink: #0b1009;
+  --color-ink-muted: #454842;
+  --color-ink-soft: #45483f;
+  --color-line: #0b10091a;
+  --color-surface: #ffffff;
+  --color-surface-alt: #fafafa;
+  --color-surface-glass: #ffffffcc;
+  --color-badge: #ffe8fc;
+  --color-dot-green: #c4ecb0;
+  --color-dot-pink: #ffd4f8;
+  --color-dot-periwinkle: #cbceea;
+  --color-pin: #edf1ff;
+  --color-hover-ink: #1c2419;
+
+  --font-literata: var(--font-literata-family), "Times New Roman", serif;
+  --font-epilogue: var(--font-epilogue-family), Arial, sans-serif;
+  --font-hanken: var(--font-hanken-family), Arial, sans-serif;
+  --font-atkinson: var(--font-atkinson-family), ui-monospace, monospace;
+  --font-fira: var(--font-fira-family), ui-monospace, monospace;
+
+  --radius-nav: 2px;
+  --radius-button: 4px;
+  --radius-profile: 24px;
+  --radius-card: 16px;
+  --radius-project: 2.065px;
+}
+
+:root {
+  --shadow-nav: 0 10px 15px -3px #0b10091a, 0 4px 6px -4px #0b10091a;
+  --shadow-card: 0 8px 12px #0000000a;
+  --shadow-contact: 0 8px 24px 0 #0000000a;
+}
+
+html {
+  color-scheme: light;
+  background: var(--color-surface);
+  scroll-behavior: auto;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-epilogue);
+  text-rendering: optimizeLegibility;
+}
+
+.font-literata {
+  font-optical-sizing: auto;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 3px;
+}
+
+main:focus,
+section:focus {
+  outline: none;
+}
+
+.card-shell:focus-within {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 3px;
+}
+
+.card-link:focus-visible {
+  outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
